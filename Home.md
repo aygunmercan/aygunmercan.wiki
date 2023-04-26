@@ -1,0 +1,1 @@
+![](C:\Users\10127657\OneDrive - NTT DATA Business Solutions\Desktop\deneme.gif)
