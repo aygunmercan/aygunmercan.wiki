@@ -1,2 +1,1 @@
-![____2](https://user-images.githubusercontent.com/45964283/234441609-48742bc1-08c1-4473-a661-ef3dbd77050f.gif)
-
+![AI-Technology-Creation-Concept](https://user-images.githubusercontent.com/45964283/234444020-0e8c1df1-4aa2-412c-8b5d-c1ea9b2f22b0.gif)
