@@ -1,1 +1,1 @@
-![deneme](https://user-images.githubusercontent.com/45964283/234438653-6b93c665-126a-4679-8a91-eec9515c6635.gif)
+![ezgif com-resize](https://user-images.githubusercontent.com/45964283/234440567-dfe2a089-e1ec-4b53-81b2-854e47d7ee13.gif)
